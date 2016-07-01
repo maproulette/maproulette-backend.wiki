@@ -1,4 +1,4 @@
-As I write this, New MapRoulette is very close to becoming, well, just MapRoulette. I will retire Old MapRoulette, and with that, Old APIs and Old Ways of creating challenges will be gone forever. In a series of articles -- this is the first instalment -- I will introduce you to different parts of New MapRoulette: the new metrics, searching and discovering Challenges, how to create a great Challenge, solving Tasks in your area, Surveys.. But I wanted to start with the part we have been paying the most attention to: creating and maintaining Challenges.
+In the following series of articles -- this is the first installment -- we will introduce you to different parts of New MapRoulette: the new metrics, searching and discovering Challenges, how to create a great Challenge, solving Tasks in your area, Surveys.. But we wanted to start with the part we have been paying the most attention to: creating and maintaining Challenges.
 
 ## Users, Projects and Challenges
 
@@ -14,7 +14,7 @@ You can access your Project's Administration screen by clicking on 'Projects' in
 
 *Project Administration screen*
 
-You will see that you have exactly one project. This should be all you need in most cases, because a Project can have as many challenges as you like. In any case, you cannot create new projects yourself. You can ask to have other users added to your Project so you can work together on Challenges, but right now you will have to ask me to add them. I can also create more projects for you, but again, you will need to just ask me.
+You will see that you have exactly one project. This should be all you need in most cases, because a Project can have as many challenges as you like. In any case, you cannot create new projects yourself. You can ask to have other users added to your Project so you can work together on Challenges, but right now you will have to ask me to add them. We can also create more projects for you, but again, you will need to just ask at `maproulette@maproulette.org`.
 
 You can inspect and change a small number of things about your brand new Project here. To change, access the Project edit screen by clicking 'Options' to the right and then 'Edit'.
 
@@ -36,11 +36,11 @@ Under your Project's Options menu, you will find the option to create a new Chal
 
 ### 1. Basic Challenge information
 
-In the first screen, you will enter the basic information about your challenge. I will walk you through the mechanics of these options without paying too much attention to what you should enter to create a great Challenge that is user friendly and fun. There will be a separate installment of this series dedicated to just that!
+In the first screen, you will enter the basic information about your challenge. We will walk you through the mechanics of these options without paying too much attention to what you should enter to create a great Challenge that is user friendly and fun. There will be a separate installment of this series dedicated to just that!
 
 ![screen1](https://www.dropbox.com/s/royz86v9ehuh2up/maproulette-challenge-wizard-screen-1.png?dl=1)
 
-* **Visible** - Decide if your Challenge should be visible. Unless you are really confident in creating new Challenges, I would recommend leaving this at `false` at first. Especially if you already set your parent Project to visible (see above). Setting your Challenge's visibility to `true` will make it appear on the home page, in the Challenge search, and in the metrics - but only if the parent Project is **also** visible.
+* **Visible** - Decide if your Challenge should be visible. Unless you are really confident in creating new Challenges, we would recommend leaving this at `false` at first. Especially if you already set your parent Project to visible (see above). Setting your Challenge's visibility to `true` will make it appear on the home page, in the Challenge search, and in the metrics - but only if the parent Project is **also** visible.
 
 * **Name** - Your Challenge name as it will appear in many places throughout the interface. This is also what your challenge will be searchable by using the Search box. This field is required, and only supports plain text.
 
@@ -136,3 +136,7 @@ If you want to share your new Challenge with other mappers, use the permalink:
 `http://maproulette.org/map/<id>`
 
 Where `<id>` is your Challenge's ID as shown in the Administration screen. This URL works regardless whether the Challenge is visible or not. So if you want have a 'private' challenge for a mapping party or OSM event to work on with a limited group, just set your Challenge or Project to invisible and share the URL.
+
+## Closing Thought
+
+Our hope is that we have given you all the tools you need to create a Challenge. We believe that we made it as easy as possible from a MapRoulette perspective. But still, you need to have access to a GeoJSON file or know how to write an Overpass QL query. Not everybody can. We would still like for anyone who has an idea for a Challenge to be able to propose it and get help publishing it on MapRoulette. If you do have an idea but you are not sure how to turn it into the necessary input for MapRoulette, please submit the idea at the [Challenge Ideas repository](https://github.com/maproulette/challenge-ideas/issues). Someone will be able to help you turn it into a Challenge!
