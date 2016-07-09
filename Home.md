@@ -4,4 +4,5 @@ The wiki will contain tutorials and documentation for MapRoulette. The API docs 
 
 ## Tutorials
 
+* [Discovering MapRoulette Challenges](https://github.com/maproulette/maproulette2/wiki/Introducing-New-MapRoulette-Part-2.-Discovering-MapRoulette-Challenges)
 * [Creating and Maintaining Challenges](https://github.com/maproulette/maproulette2/wiki/Introducing-New-MapRoulette---Part-1.-Creating-and-Maintaining-Challenges)
