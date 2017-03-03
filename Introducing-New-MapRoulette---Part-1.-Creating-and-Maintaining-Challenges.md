@@ -48,7 +48,7 @@ In the first screen, you will enter the basic information about your challenge. 
 
 * **Blurb** - A brief description of your challenge, which will be shown when you click on the marker that represents your Challenge on the MapRoulette home page map. This field supports Markdown.
 
-* **Instruction** - The instruction tells a mapper how to resolve a Task in your Challenge. This field is optional, and supports Markdown.
+* **Instruction** - The instruction tells a mapper how to resolve a Task in your Challenge. This is what mappers see in the top left corner every time a task is loaded, and is the primary piece of information for the mapper about how to solve the task, so think about this field carefully. You can include links to the OSM wiki or any other hyperlink if you want, because this field supports Markdown. This field is required. 
 
 * **Difficulty** - Choose between Easy, Normal and Difficult to give an indication to mappers what skill level is required to resolve the Tasks in your Challenge.
 
