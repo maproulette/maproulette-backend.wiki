@@ -10,7 +10,7 @@ When you sign in to MapRoulette for the first time, an empty Project is created 
 
 You can access your Project's Administration screen by clicking on 'Projects' in the left sidebar.
 
-![projects](https://www.dropbox.com/s/ma24afo73zk73jm/Screenshot%202016-06-30%2009.56.14.png?dl=1)
+![projects](https://s3-us-west-2.amazonaws.com/blog-image-hosting/Screenshot%202016-06-30%2009.56.14.png)
 
 *Project Administration screen*
 
@@ -18,7 +18,7 @@ You will see that you have exactly one project. This should be all you need in m
 
 You can inspect and change a small number of things about your brand new Project here. To change, access the Project edit screen by clicking 'Options' to the right and then 'Edit'.
 
-![project-options](https://www.dropbox.com/s/v0jisdsb1udjn7m/Screenshot%202016-06-30%2010.02.02.png?dl=1)
+![project-options](https://s3-us-west-2.amazonaws.com/blog-image-hosting/Screenshot%202016-06-30%2010.02.02.png)
 
 * **Visibility** - If you set your project to Visible, all Challenges under it that are also set to Visible will appear in on the MapRoulette home page map view, in Search results, and in the metrics. Effectively, making your Project visible **publishes** any Challenges under it that are also Visible. You can still share static Challenge URLs for any of your Challenges with people and it will work. So until you set your Project to Visible, you can see your Project as testing ground for Challenges.
 
@@ -38,7 +38,7 @@ Under your Project's Options menu, you will find the option to create a new Chal
 
 In the first screen, you will enter the basic information about your challenge. We will walk you through the mechanics of these options without paying too much attention to what you should enter to create a great Challenge that is user friendly and fun. There will be a separate installment of this series dedicated to just that!
 
-![screen1](https://www.dropbox.com/s/royz86v9ehuh2up/maproulette-challenge-wizard-screen-1.png?dl=1)
+![screen1](https://s3-us-west-2.amazonaws.com/blog-image-hosting/maproulette-challenge-wizard-screen-1.png)
 
 * **Visible** - Decide if your Challenge should be visible. Unless you are really confident in creating new Challenges, we would recommend leaving this at `false` at first. Especially if you already set your parent Project to visible (see above). Setting your Challenge's visibility to `true` will make it appear on the home page, in the Challenge search, and in the metrics - but only if the parent Project is **also** visible.
 
@@ -58,7 +58,7 @@ Once you filled out at least the required fields, continue to page 2 where we wi
 
 Every Task in MapRoulette basically consists of a geometry. A point, line or polygon indicating on the map where it is that you want the mapper to pay attention to. This screen lets you define the Tasks for your Challenge by telling MapRoulette about the geometries.
 
-![screen2](https://www.dropbox.com/s/lylcwy42bns5c4i/Screenshot%202016-06-30%2015.24.07.png?dl=1)
+![screen2](https://s3-us-west-2.amazonaws.com/blog-image-hosting/Screenshot%202016-06-30%2015.24.07.png)
 
 There are three ways to feed geometries into your challenge: via an Overpass query, via a GeoJSON file on your computer, or via a URL pointing to a GeoJSON file on the internet.
 
@@ -92,7 +92,7 @@ The other option is to use a GeoJSON file you already have. This could be great 
 
 The only difference between using a local file and a URL is where you tell MapRoulette to get it from. If you use a URL, make sure you point to the raw GeoJSON file, not a page that contains a link to the file, or MapRoulette will not be able to make sense of it.
 
-![geojson](https://www.dropbox.com/s/jv46e9edxrqheca/Screenshot%202016-07-01%2011.18.33.png?dl=1)
+![geojson](https://s3-us-west-2.amazonaws.com/blog-image-hosting/Screenshot%202016-07-01%2011.18.33.png)
 
 *An example of a (long) GeoJSON URL ready to be consumed by MapRoulette*
 
@@ -100,7 +100,7 @@ The only difference between using a local file and a URL is where you tell MapRo
 
 The third, optional step is defining priorities for your challenge. This allows you to make sure certain tasks are shown before others. For example, if you have a Challenge that involves `secondary` and `tertiary` ways, you could set the default priority to Medium and add a filter that says `highway=secondary` ways should be treated as High priority:
 
-![prios](https://www.dropbox.com/s/aho5r7uu4hitc6g/Screenshot%202016-07-01%2011.31.42.png?dl=1)
+![prios](https://s3-us-west-2.amazonaws.com/blog-image-hosting/Screenshot%202016-07-01%2011.31.42.png)
 
 You can skip this step altogether if you do not need certain tasks to be prioritized.
 
@@ -108,7 +108,7 @@ You can skip this step altogether if you do not need certain tasks to be priorit
 
 You are now ready to post your Challenge. Do this by clicking 'Complete' at the top of the wizard screen. Next, MapRoulette will spring into action. It will create your Challenge and fetch the Task data. You will be returned to the Project Administration screen, where you will now see your brand new Challenge:
 
-![admin](https://www.dropbox.com/s/mcx7b7logmnkqev/Screenshot%202016-07-01%2011.36.20.png?dl=1)
+![admin](https://s3-us-west-2.amazonaws.com/blog-image-hosting/Screenshot%202016-07-01%2011.36.20.png)
 
 The Status column will say 'Loading Tasks' at first as it is fetching the data from your file or the internet. It will not automatically update, so if you are anxious, you can refresh the page until you see the Task count climb up as Tasks are created. If all went well, it will finally say 'Complete'.
 
@@ -116,7 +116,7 @@ The Status column will say 'Loading Tasks' at first as it is fetching the data f
 
 Now that your Challenge exists in MapRoulette, there are quite a few things you can do with it. The first thing you may want to try is to click 'View' in the Options menu next to your Challenge in the Administration screen to get an overview map of your Tasks. You can click on any of them to reveal a button that takes you straight to that task.
 
-![overview](https://www.dropbox.com/s/5oq7s2jxskar3sm/Screenshot%202016-07-01%2012.20.17.png?dl=1)
+![overview](https://s3-us-west-2.amazonaws.com/blog-image-hosting/Screenshot%202016-07-01%2012.20.17.png)
 
 *Overview map of a Challenge with a small number of Tasks in Utah*
 
