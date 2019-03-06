@@ -1,3 +1,5 @@
+DEPRECATED - Please see [Help and Resources](https://github.com/osmlab/maproulette3/wiki/Help-and-Resources) for the latest information regarding creating challenges.
+
 Creating MapRoulette challenges has never been easier. You can use [the API]() or the brand new Challenge Wizard. I will cover the API in a future post. I have already covered the Wizard in general in [a previous post](https://github.com/maproulette/maproulette2/wiki/Introducing-New-MapRoulette---Part-1.-Creating-and-Maintaining-Challenges), but right now I want to focus on creating a Challenge with a GeoJSON file.
 
 In my example case, I have a GeoJSON file containing all the bus stop locations in Utah. I downloaded these as a Shapefile from the [Utah GIS portal](https://gis.utah.gov/) and converted them to GeoJSON using QGIS (there are other methods too, like `ogr2ogr` but I am too old for that). The result looks like this:
