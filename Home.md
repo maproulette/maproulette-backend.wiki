@@ -1,1 +1,1 @@
-No information here
+For the latest information please go [https://github.com/osmlab/maproulette3/wiki](https://github.com/osmlab/maproulette3/wiki).
